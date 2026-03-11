@@ -1,0 +1,361 @@
+/* 🌸 Miku Pastel Beige Theme 🌸 */
+/* Slim version with soft pastel colors - Updated to match #eed9c4 */
+
+/* ---- 💫 Main Colors - Pastel Beige 💫 ---- */
+@define-color bar-bg rgba(238, 217, 196, 0.92);
+@define-color main-bg #FAF3E1;
+@define-color main-fg #5a4a42;
+@define-color wb-act-bg #fff9f5;
+@define-color wb-hvr-bg #fffcf7;
+
+/* Miku pastel accent colors */
+@define-color miku-cyan #a8e6f7;
+@define-color miku-pink #ffd4e8;
+@define-color miku-green #c4f0e0;
+@define-color miku-light #f0f9ff;
+@define-color miku-lavender #e8dff5;
+@define-color miku-peach #ffe5d9;
+@define-color miku-mint #d4f4dd;
+
+/* Soft borders - Adjusted to match beige */
+@define-color border-light #f5e8d9;
+@define-color border-mid #dcc9b4;
+@define-color border-dark #c8b5a0;
+
+* {
+    font-family: "JetBrains Mono Nerd Font", "Font Awesome 6 Free";
+    font-size: 12px;
+    border-radius: 8px;
+    border: none;
+    min-height: 0px;
+}
+
+window#waybar {
+    background: @bar-bg;
+    color: @main-fg;
+    border-bottom: 1px solid @border-mid;
+    box-shadow: 0px 1px 3px rgba(90, 74, 66, 0.1);
+}
+
+/* ---- 💫 Workspaces Slim Pastel 💫 ---- */
+#workspaces {
+    background: transparent;
+    margin: 2px 4px;
+}
+
+#workspaces button {
+    all: unset;
+    background: @main-bg;
+    color: @main-fg;
+    font-size: 11px;
+    font-weight: 500;
+    min-width: 24px;
+    margin: 2px 1px;
+    padding: 2px 8px;
+    border: 1px solid @border-mid;
+    transition: all 0.2s ease;
+}
+
+#workspaces button:hover {
+    background: #f5e4d4;
+    border-color: @miku-cyan;
+    box-shadow: 0px 0px 4px rgba(168, 230, 247, 0.3);
+}
+
+#workspaces button.active {
+    background: linear-gradient(135deg, @miku-light 0%, @miku-cyan 100%);
+    color: #4a7b8a;
+    font-weight: 600;
+    border: 1px solid #8dc9e0;
+    box-shadow: 0px 0px 6px rgba(168, 230, 247, 0.4);
+}
+
+#workspaces button.urgent {
+    background: linear-gradient(135deg, @miku-peach 0%, @miku-pink 100%);
+    color: #9a5a6a;
+    border-color: #ffc4d8;
+}
+
+/* ---- 💫 Window Title Slim 💫 ---- */
+#window {
+    background: @main-bg;
+    color: @main-fg;
+    padding: 2px 10px;
+    margin: 2px 3px;
+    border: 1px solid @border-mid;
+    font-size: 11px;
+}
+
+/* ---- 💫 Modules Slim Pastel Style 💫 ---- */
+#tray,
+#clock,
+#battery,
+#cpu,
+#memory,
+#temperature,
+#backlight,
+#network,
+#pulseaudio,
+#wireplumber,
+#custom-menu,
+#custom-power,
+#custom-weather,
+#idle_inhibitor,
+#custom-playerctl,
+#custom-cava_mviz,
+#bluetooth,
+#mpris,
+#disk,
+#custom-updates,
+#custom-cycle_wall,
+#custom-light_dark,
+#custom-lock,
+#custom-swaync {
+    background: @main-bg;
+    color: @main-fg;
+    font-weight: 500;
+    padding: 2px 8px;
+    margin: 2px 1px;
+    border: 1px solid @border-mid;
+    font-size: 11px;
+}
+
+/* ---- 💫 Clock - Matching Beige 💫 ---- */
+#clock {
+    background: linear-gradient(135deg, #f5e4d4 0%, #e8d1bc 100%);
+    color: @main-fg;
+    font-weight: 600;
+    padding: 2px 12px;
+    border: 1px solid @border-dark;
+}
+
+/* ---- 💫 Battery - Soft Miku Pink 💫 ---- */
+#battery {
+    background: linear-gradient(135deg, #ffeef7 0%, @miku-pink 100%);
+    color: #9a5a6a;
+}
+
+#battery.charging {
+    background: linear-gradient(135deg, #efffef 0%, @miku-mint 100%);
+    color: #5a8a6a;
+}
+
+#battery.warning:not(.charging) {
+    background: linear-gradient(135deg, #fff5e8 0%, @miku-peach 100%);
+    color: #9a6a4a;
+}
+
+#battery.critical:not(.charging) {
+    background: linear-gradient(135deg, #ffe8e8 0%, #ffc8c8 100%);
+    color: #9a4a4a;
+}
+
+/* ---- 💫 CPU & Memory - Soft Cyan & Green 💫 ---- */
+#cpu {
+    background: linear-gradient(135deg, #e8f5ff 0%, @miku-cyan 100%);
+    color: #4a7b8a;
+}
+
+#memory {
+    background: linear-gradient(135deg, #efffef 0%, @miku-green 100%);
+    color: #5a8a7a;
+}
+
+#disk {
+    background: linear-gradient(135deg, #f5e8dc 0%, @miku-peach 100%);
+    color: #9a7a6a;
+}
+
+/* ---- 💫 Temperature 💫 ---- */
+#temperature {
+    background: linear-gradient(135deg, #e8f5ff 0%, #d4e8f5 100%);
+    color: #5a7a8a;
+}
+
+#temperature.critical {
+    background: linear-gradient(135deg, #ffe8e8 0%, #ffc8d8 100%);
+    color: #9a4a5a;
+}
+
+/* ---- 💫 Backlight 💫 ---- */
+#backlight {
+    background: linear-gradient(135deg, #fffef5 0%, #fff5d4 100%);
+    color: #9a8a5a;
+}
+
+/* ---- 💫 Network 💫 ---- */
+#network {
+    background: linear-gradient(135deg, #f5f0ff 0%, @miku-lavender 100%);
+    color: #7a6a8a;
+}
+
+#network.disconnected {
+    background: linear-gradient(135deg, #f0e8dc 0%, #e0d4c8 100%);
+    color: #8a7a6a;
+}
+
+/* ---- 💫 Audio 💫 ---- */
+#pulseaudio,
+#wireplumber {
+    background: linear-gradient(135deg, #fff5e8 0%, @miku-peach 100%);
+    color: #9a7a6a;
+}
+
+#pulseaudio.muted,
+#wireplumber.muted {
+    background: linear-gradient(135deg, #f0e8dc 0%, #e0d4c8 100%);
+    color: #9a9a9a;
+}
+
+/* ---- 💫 Bluetooth 💫 ---- */
+#bluetooth {
+    background: linear-gradient(135deg, #e8f5ff 0%, @miku-cyan 100%);
+    color: #5a7a8a;
+}
+
+#bluetooth.disabled {
+    background: linear-gradient(135deg, #f0e8dc 0%, #e0d4c8 100%);
+    color: #9a9a9a;
+}
+
+/* ---- 💫 Custom Menu (Start Button) 💫 ---- */
+#custom-menu {
+    background: linear-gradient(135deg, #efffef 0%, @miku-green 100%);
+    color: #5a8a7a;
+    font-weight: 600;
+    padding: 2px 12px;
+    border: 1px solid #a8d8c8;
+}
+
+#custom-menu:hover {
+    background: linear-gradient(135deg, #e8f8f0 0%, @miku-mint 100%);
+    box-shadow: 0px 0px 6px rgba(196, 240, 224, 0.4);
+}
+
+/* ---- 💫 Power Menu 💫 ---- */
+#custom-power {
+    background: linear-gradient(135deg, #ffe8e8 0%, @miku-pink 100%);
+    color: #9a5a6a;
+    font-weight: 600;
+}
+
+#custom-power:hover {
+    box-shadow: 0px 0px 6px rgba(255, 212, 232, 0.4);
+}
+
+/* ---- 💫 Weather 💫 ---- */
+#custom-weather {
+    background: linear-gradient(135deg, #e8f5ff 0%, #d4e8f5 100%);
+    color: #5a7a8a;
+}
+
+/* ---- 💫 Idle Inhibitor 💫 ---- */
+#idle_inhibitor {
+    background: linear-gradient(135deg, #fffef5 0%, @miku-peach 100%);
+    color: #9a7a5a;
+}
+
+#idle_inhibitor.activated {
+    background: linear-gradient(135deg, #ffe8e8 0%, #ffc8d8 100%);
+    color: #9a5a6a;
+}
+
+/* ---- 💫 Playerctl 💫 ---- */
+#custom-playerctl,
+#mpris {
+    background: linear-gradient(135deg, #f5f0ff 0%, @miku-lavender 100%);
+    color: #7a6a8a;
+    padding: 2px 10px;
+}
+
+/* ---- 💫 Cava Visualizer 💫 ---- */
+#custom-cava_mviz {
+    background: linear-gradient(135deg, #efffef 0%, @miku-green 100%);
+    color: #5a8a7a;
+}
+
+/* ---- 💫 Updates 💫 ---- */
+#custom-updates {
+    background: linear-gradient(135deg, #ffeef7 0%, @miku-pink 100%);
+    color: #9a5a6a;
+}
+
+/* ---- 💫 Lock 💫 ---- */
+#custom-lock {
+    background: linear-gradient(135deg, #fffef5 0%, @miku-peach 100%);
+    color: #9a7a5a;
+}
+
+/* ---- 💫 Notification Center 💫 ---- */
+#custom-swaync {
+    background: linear-gradient(135deg, #f5f0ff 0%, @miku-lavender 100%);
+    color: #7a6a8a;
+}
+
+/* ---- 💫 Cycle Wallpaper 💫 ---- */
+#custom-cycle_wall {
+    background: linear-gradient(135deg, #f5e8dc 0%, @miku-peach 100%);
+    color: #9a7a6a;
+}
+
+/* ---- 💫 Light/Dark Mode 💫 ---- */
+#custom-light_dark {
+    background: linear-gradient(135deg, #fffef5 0%, #fff5d4 100%);
+    color: #9a8a5a;
+}
+
+/* ---- 💫 Tray Slim 💫 ---- */
+#tray {
+    background: @main-bg;
+    padding: 2px 6px;
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+    background-color: @miku-pink;
+    border-radius: 6px;
+}
+
+/* ---- 💫 Tooltips Pastel 💫 ---- */
+tooltip {
+    background: #f5e4d4;
+    color: @main-fg;
+    border: 1px solid @border-dark;
+    border-radius: 8px;
+    box-shadow: 0px 2px 6px rgba(90, 74, 66, 0.15);
+}
+
+tooltip label {
+    color: @main-fg;
+    padding: 4px 8px;
+}
+
+/* ---- 💫 Hover effects 💫 ---- */
+#battery:hover,
+#cpu:hover,
+#memory:hover,
+#disk:hover,
+#temperature:hover,
+#backlight:hover,
+#network:hover,
+#pulseaudio:hover,
+#wireplumber:hover,
+#bluetooth:hover,
+#custom-weather:hover,
+#idle_inhibitor:hover,
+#custom-playerctl:hover,
+#mpris:hover,
+#custom-cava_mviz:hover,
+#custom-updates:hover,
+#custom-cycle_wall:hover,
+#custom-light_dark:hover,
+#custom-lock:hover,
+#custom-swaync:hover {
+    box-shadow: 0px 0px 8px rgba(168, 230, 247, 0.4);
+    background: #f5e4d4;
+    transition: all 0.2s ease;
+}

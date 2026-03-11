@@ -1,0 +1,158 @@
+/* Miku Windows XP Retro Theme - Beige Edition */
+
+@define-color bar-bg rgba(245, 245, 220, 0.95);
+@define-color main-bg #F5F5DC;
+@define-color main-fg #000000;
+@define-color miku-cyan #39D5FF;
+@define-color miku-pink #FFB6E0;
+@define-color miku-green #00D4AA;
+@define-color miku-light #E8F5FF;
+@define-color border-light #ffffff;
+@define-color border-dark #8B7355;
+
+* {
+    font-family: "JetBrains Mono Nerd Font";
+    font-size: 12px;
+    border-radius: 0px;
+    border: none;
+    min-height: 0px;
+}
+
+window#waybar {
+    background: @bar-bg;
+    color: @main-fg;
+    border-bottom: 2px solid @border-dark;
+}
+
+#workspaces {
+    margin-left: 8px;
+}
+
+#workspaces button {
+    background: @main-bg;
+    color: @main-fg;
+    padding: 2px 8px;
+    margin: 2px 1px;
+    min-width: 25px;
+    border-left: 1px solid @border-light;
+    border-top: 1px solid @border-light;
+    border-right: 1px solid @border-dark;
+    border-bottom: 1px solid @border-dark;
+}
+
+#workspaces button.active {
+    background: linear-gradient(180deg, @miku-light 0%, @miku-cyan 100%);
+    color: #003366;
+    font-weight: bold;
+}
+
+#window {
+    background: @main-bg;
+    color: @main-fg;
+    padding: 2px 8px;
+    margin: 2px;
+    border-left: 1px solid @border-light;
+    border-top: 1px solid @border-light;
+    border-right: 1px solid @border-dark;
+    border-bottom: 1px solid @border-dark;
+}
+
+#clock,
+#battery,
+#cpu,
+#memory,
+#network,
+#pulseaudio,
+#wireplumber,
+#bluetooth,
+#backlight,
+#temperature,
+#disk,
+#tray,
+#custom-menu,
+#custom-power,
+#custom-weather,
+#custom-playerctl,
+#custom-updates,
+#custom-lock,
+#custom-swaync,
+#mpris,
+#idle_inhibitor {
+    background: @main-bg;
+    color: @main-fg;
+    padding: 2px 8px;
+    margin: 2px 1px;
+    border-left: 1px solid @border-light;
+    border-top: 1px solid @border-light;
+    border-right: 1px solid @border-dark;
+    border-bottom: 1px solid @border-dark;
+}
+
+#custom-cava_mviz {
+    background: linear-gradient(180deg, #D4FFE8 0%, @miku-green 100%);
+    color: #003320;
+    padding: 2px 8px;
+    margin: 2px 1px;
+    margin-right: 8px;
+    border-left: 1px solid @border-light;
+    border-top: 1px solid @border-light;
+    border-right: 1px solid @border-dark;
+    border-bottom: 1px solid @border-dark;
+}
+
+#battery {
+    background: linear-gradient(180deg, #FFE8E8 0%, @miku-pink 100%);
+    color: #660033;
+}
+
+#battery.charging {
+    background: linear-gradient(180deg, #E8FFE8 0%, @miku-green 100%);
+    color: #003320;
+}
+
+#cpu {
+    background: linear-gradient(180deg, #E8F5FF 0%, @miku-cyan 100%);
+    color: #003366;
+}
+
+#memory {
+    background: linear-gradient(180deg, #E8FFE8 0%, #A0E6C8 100%);
+    color: #003320;
+}
+
+#network {
+    background: linear-gradient(180deg, #E8E8FF 0%, #C8C8FF 100%);
+    color: #330066;
+}
+
+#pulseaudio,
+#wireplumber {
+    background: linear-gradient(180deg, #FFF5E8 0%, #FFE8C8 100%);
+    color: #664400;
+}
+
+#custom-menu {
+    background: linear-gradient(180deg, #90EE90 0%, #3CB371 100%);
+    color: #ffffff;
+    font-weight: bold;
+    padding: 2px 10px;
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.5);
+}
+
+#tray {
+    background: @main-bg;
+    padding: 2px 6px;
+    margin-right: 4px;
+}
+
+tooltip {
+    background: @main-bg;
+    color: @main-fg;
+    border: 2px solid @border-dark;
+    border-radius: 0px;
+}
+
+tooltip label {
+    color: @main-fg;
+    padding: 4px 8px;
+}

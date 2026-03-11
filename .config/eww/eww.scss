@@ -1,0 +1,58 @@
+* {
+  all: unset;
+  background: transparent;
+  font-family: "Nunito", "Noto Sans", sans-serif;
+}
+
+window {
+  background: transparent;
+}
+
+.container {
+  padding: 0px;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 94, 168, 0.45) 0%,
+    rgba(201, 160, 255, 0.35) 50%,
+    rgba(233, 30, 140, 0.5) 100%
+  );
+  color: white;
+  border-radius: 16px;
+  border-style: solid;
+  border-width: 2px;
+  border-color: rgba(255, 228, 240, 0.5);
+  border-bottom-color: rgba(233, 30, 140, 0.6);
+  border-right-color: rgba(233, 30, 140, 0.6);
+  box-shadow:
+    inset 0px 0px 12px rgba(233, 30, 140, 0.2),
+    0px 4px 12px rgba(233, 30, 140, 0.25);
+}
+
+.completelytrans {
+  background: none;
+}
+
+.daybox {
+  border-radius: 10px;
+  margin: 8px;
+}
+
+.date-label {
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 228, 240, 0.3),
+    rgba(255, 94, 168, 0.2)
+  );
+  font-size: 15px;
+  font-weight: 700;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border-style: solid;
+  border-width: 1px;
+  border-color: rgba(255, 228, 240, 0.5);
+  border-top-color: rgba(255, 255, 255, 0.6);
+  color: #fff;
+  text-shadow: 0px 0px 6px rgba(233, 30, 140, 0.7);
+  box-shadow: 0px 0px 8px rgba(233, 30, 140, 0.3);
+  letter-spacing: 0.5px;
+}
